@@ -1,0 +1,237 @@
+<index html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VANTARD PRIVÉ — Hospitalidad de Ultra Lujo · Caracas</title>
+<meta name="description" content="Hospitalidad de alto nivel en la intimidad de su residencia. Chef privado, bartender y protocolo de salón. Solo por referido personal.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#C4A35A;--gold-dim:#8A6F3A;--gold-pale:#E8D5A0;--gold-ghost:rgba(196,163,90,0.08);--black:#0D0D0D;--black2:#141414;--black3:#1A1A1A;--white:#F9F7F2;--serif:'Cinzel',serif;--body:'Cormorant Garamond',Georgia,serif}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:var(--body);overflow-x:hidden}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-track{background:var(--black)}::-webkit-scrollbar-thumb{background:var(--gold-dim);border-radius:2px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:28px 60px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(to bottom,rgba(13,13,13,0.97) 0%,transparent 100%);border-bottom:0.5px solid rgba(196,163,90,0.12);transition:padding 0.3s}
+nav.scrolled{padding:18px 60px;background:rgba(13,13,13,0.98)}
+.nav-logo{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:0.55em;color:var(--gold)}
+.nav-tag{font-family:var(--serif);font-size:9px;font-weight:300;letter-spacing:0.5em;color:var(--gold-dim)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;padding:120px 40px 80px}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 60%,rgba(196,163,90,0.05) 0%,transparent 70%)}
+.ring{position:absolute;border:0.5px solid rgba(196,163,90,0.05);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}
+.shield-wrap{margin-bottom:40px;animation:fadeUp 1.2s ease both}
+.hero-eyebrow{font-family:var(--serif);font-size:9px;font-weight:300;letter-spacing:0.7em;color:var(--gold-dim);margin-bottom:24px;animation:fadeUp 1.2s 0.2s ease both}
+.hero-title{font-family:var(--serif);font-size:clamp(52px,9vw,100px);font-weight:700;letter-spacing:0.22em;color:var(--gold);line-height:1;margin-bottom:8px;animation:fadeUp 1.2s 0.3s ease both}
+.hero-sub{font-family:var(--serif);font-size:clamp(12px,1.5vw,14px);font-weight:300;letter-spacing:0.6em;color:var(--gold-dim);margin-bottom:48px;animation:fadeUp 1.2s 0.4s ease both}
+.hero-desc{font-family:var(--body);font-size:clamp(18px,2.2vw,23px);font-weight:300;font-style:italic;color:rgba(249,247,242,0.6);line-height:1.85;max-width:540px;margin:0 auto 60px;animation:fadeUp 1.2s 0.5s ease both}
+.hero-divider{display:flex;align-items:center;gap:16px;margin-bottom:60px;animation:fadeUp 1.2s 0.6s ease both}
+.hero-divider span{width:60px;height:0.5px;background:var(--gold);opacity:0.4}
+.hero-divider em{font-family:var(--serif);font-size:8px;letter-spacing:0.5em;color:var(--gold-dim);font-style:normal}
+.cta-btn{font-family:var(--serif);font-size:10px;font-weight:400;letter-spacing:0.5em;color:var(--gold);border:0.5px solid rgba(196,163,90,0.5);padding:18px 52px;cursor:pointer;background:transparent;transition:all 0.4s;text-decoration:none;display:inline-block;position:relative;overflow:hidden}
+.cta-btn::before{content:'';position:absolute;inset:0;background:var(--gold-ghost);transform:scaleX(0);transform-origin:left;transition:transform 0.4s}
+.cta-btn:hover::before{transform:scaleX(1)}.cta-btn:hover{border-color:var(--gold)}
+.scroll-hint{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-hint span{font-family:var(--serif);font-size:8px;letter-spacing:0.5em;color:var(--gold-dim)}
+.scroll-line{width:0.5px;height:40px;background:linear-gradient(to bottom,var(--gold-dim),transparent);animation:scrollAnim 2s infinite}
+section{padding:120px 60px;position:relative}
+.section-label{font-family:var(--serif);font-size:8px;letter-spacing:0.6em;color:var(--gold-dim);margin-bottom:16px;display:block}
+.section-title{font-family:var(--serif);font-size:clamp(28px,4vw,48px);font-weight:400;letter-spacing:0.15em;color:var(--gold);line-height:1.2;margin-bottom:32px}
+.section-body{font-family:var(--body);font-size:clamp(17px,1.8vw,20px);font-weight:300;line-height:1.9;color:rgba(249,247,242,0.65)}
+.gold-line{width:40px;height:0.5px;background:var(--gold);margin-bottom:40px;opacity:0.6}
+.problema{background:var(--black2);border-top:0.5px solid rgba(196,163,90,0.1)}
+.problema-inner{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.problema-quote{font-family:var(--body);font-size:clamp(22px,3vw,38px);font-style:italic;font-weight:300;color:var(--white);line-height:1.65;border-left:1px solid var(--gold);padding-left:40px}
+.problema-quote em{color:var(--gold);font-style:normal}
+.problema-text{font-family:var(--body);font-size:clamp(16px,1.6vw,18px);font-weight:300;line-height:1.95;color:rgba(249,247,242,0.6)}
+.problema-text p{margin-bottom:22px}.problema-text p:last-child{margin-bottom:0}
+.problema-text strong{color:var(--gold);font-weight:400}
+.servicios{background:var(--black)}
+.servicios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(196,163,90,0.12);border:0.5px solid rgba(196,163,90,0.12);max-width:1100px;margin:64px auto 0}
+.servicio-card{background:var(--black);padding:56px 44px;transition:background 0.4s;position:relative;overflow:hidden}
+.servicio-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform 0.6s}
+.servicio-card:hover{background:rgba(196,163,90,0.04)}.servicio-card:hover::after{transform:scaleX(1)}
+.servicio-num{font-family:var(--serif);font-size:10px;letter-spacing:0.4em;color:var(--gold-dim);margin-bottom:32px;display:block}
+.servicio-icon{width:44px;height:44px;margin-bottom:26px}
+.servicio-name{font-family:var(--serif);font-size:clamp(13px,1.5vw,17px);font-weight:600;letter-spacing:0.25em;color:var(--gold);margin-bottom:18px}
+.servicio-desc{font-family:var(--body);font-size:clamp(15px,1.5vw,17px);font-weight:300;line-height:1.85;color:rgba(249,247,242,0.55)}
+.servicio-detail{margin-top:28px;padding-top:24px;border-top:0.5px solid rgba(196,163,90,0.15);font-family:var(--serif);font-size:8.5px;letter-spacing:0.28em;color:var(--gold-dim)}
+.costos{background:var(--black3);border-top:0.5px solid rgba(196,163,90,0.1);border-bottom:0.5px solid rgba(196,163,90,0.1)}
+.costos-inner{max-width:1000px;margin:0 auto}
+.costos-intro{text-align:center;max-width:620px;margin:0 auto 80px}
+.costos-table{width:100%;border-collapse:separate;border-spacing:0 2px}
+.costos-table thead th{font-family:var(--serif);font-size:9px;letter-spacing:0.45em;color:var(--gold-dim);font-weight:300;padding:20px 32px;text-align:left;border-bottom:0.5px solid rgba(196,163,90,0.25)}
+.costos-table tbody tr{background:rgba(196,163,90,0.03);transition:background 0.3s}
+.costos-table tbody tr:hover{background:rgba(196,163,90,0.08)}
+.costos-table tbody td{padding:24px 32px;font-family:var(--body);font-size:clamp(15px,1.6vw,18px);font-weight:300;color:rgba(249,247,242,0.75);line-height:1.5;border-bottom:0.5px solid rgba(196,163,90,0.08)}
+.costos-table tbody td:first-child{font-family:var(--serif);font-size:12px;letter-spacing:0.2em;color:var(--gold);font-weight:400}
+.costos-table tbody td.precio{font-family:var(--serif);font-size:14px;letter-spacing:0.1em;color:var(--gold-pale);white-space:nowrap}
+.fee-row td{border-top:0.5px solid rgba(196,163,90,0.2)!important}
+.costos-note{margin-top:40px;text-align:center;font-family:var(--body);font-size:clamp(15px,1.5vw,17px);font-style:italic;color:rgba(249,247,242,0.35);line-height:1.9}
+.referidos{background:var(--black);text-align:center;padding:140px 60px}
+.referidos-inner{max-width:640px;margin:0 auto}
+.referidos-mark{font-family:var(--body);font-size:clamp(26px,3.8vw,46px);font-style:italic;font-weight:300;color:var(--white);line-height:1.75;margin-bottom:52px}
+.referidos-mark em{color:var(--gold);font-style:normal}
+.ref-divider{display:flex;align-items:center;gap:20px;justify-content:center;margin-bottom:48px}
+.ref-divider span{flex:1;max-width:100px;height:0.5px;background:rgba(196,163,90,0.3)}
+.ref-divider em{font-family:var(--serif);font-size:8px;letter-spacing:0.5em;color:var(--gold-dim);font-style:normal}
+.referidos-sub{font-family:var(--serif);font-size:10px;letter-spacing:0.45em;color:var(--gold-dim);margin-bottom:52px;line-height:1.9}
+.contacto{background:var(--black2);border-top:0.5px solid rgba(196,163,90,0.15);padding:100px 60px;text-align:center}
+.contacto-inner{max-width:500px;margin:0 auto}
+.contacto-number{font-family:var(--serif);font-size:clamp(22px,3vw,36px);font-weight:400;letter-spacing:0.2em;color:var(--gold);margin:32px 0 12px;display:block}
+.contacto-label{font-family:var(--serif);font-size:9px;letter-spacing:0.5em;color:var(--gold-dim);margin-bottom:40px;display:block}
+.wa-btn{display:inline-block;font-family:var(--serif);font-size:10px;letter-spacing:0.4em;color:var(--black);background:var(--gold);padding:16px 44px;text-decoration:none;transition:opacity 0.3s;margin-bottom:48px}
+.wa-btn:hover{opacity:0.85}
+.contacto-cierre{font-family:var(--body);font-size:clamp(15px,1.5vw,17px);font-style:italic;color:rgba(249,247,242,0.35);line-height:1.9}
+footer{background:var(--black);border-top:0.5px solid rgba(196,163,90,0.1);padding:32px 60px;display:flex;justify-content:space-between;align-items:center}
+.footer-name{font-family:var(--serif);font-size:12px;letter-spacing:0.5em;color:var(--gold-dim)}
+.footer-tag{font-family:var(--serif);font-size:8px;letter-spacing:0.4em;color:rgba(196,163,90,0.3)}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.9s,transform 0.9s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:0.15s}.reveal-delay-2{transition-delay:0.3s}.reveal-delay-3{transition-delay:0.45s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes scrollAnim{0%,100%{opacity:0;transform:scaleY(0);transform-origin:top}50%{opacity:1;transform:scaleY(1)}}
+@media(max-width:900px){nav{padding:20px 24px}nav.scrolled{padding:14px 24px}.nav-tag{display:none}section{padding:80px 24px}.problema-inner{grid-template-columns:1fr;gap:48px}.servicios-grid{grid-template-columns:1fr}.referidos{padding:100px 24px}.contacto{padding:80px 24px}footer{flex-direction:column;gap:12px;text-align:center;padding:24px}.costos-table thead th,.costos-table tbody td{padding:14px 14px}}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <div class="nav-logo">VANTARD</div>
+  <div class="nav-tag">PRIVÉ &nbsp;·&nbsp; SOLO POR REFERIDO</div>
+</nav>
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="ring" style="width:700px;height:700px"></div>
+  <div class="ring" style="width:1100px;height:1100px"></div>
+  <div class="ring" style="width:1500px;height:1500px"></div>
+  <div class="shield-wrap">
+    <svg width="110" viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M60 4 L108 28 L108 72 C108 104 84 122 60 132 C36 122 12 104 12 72 L12 28 Z" stroke="#C4A35A" stroke-width="1.2" fill="none"/>
+      <path d="M60 16 L96 36 L96 70 C96 96 76 112 60 120 C44 112 24 96 24 70 L24 36 Z" stroke="#C4A35A" stroke-width="0.5" fill="none" opacity="0.4"/>
+      <path d="M22 22 Q60 6 98 22" stroke="#C4A35A" stroke-width="1.2" fill="none"/>
+      <path d="M28 25 Q60 12 92 25" stroke="#C4A35A" stroke-width="0.5" fill="none" opacity="0.4"/>
+      <line x1="34" y1="38" x2="57" y2="98" stroke="#C4A35A" stroke-width="2" stroke-linecap="round"/>
+      <line x1="86" y1="38" x2="63" y2="98" stroke="#C4A35A" stroke-width="2" stroke-linecap="round"/>
+      <line x1="44" y1="38" x2="63" y2="82" stroke="#C4A35A" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+      <line x1="76" y1="38" x2="57" y2="82" stroke="#C4A35A" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+      <circle cx="60" cy="98" r="2.5" fill="#C4A35A"/>
+    </svg>
+  </div>
+  <p class="hero-eyebrow">HOSPITALIDAD DE ULTRA LUJO · CARACAS</p>
+  <h1 class="hero-title">VANTARD</h1>
+  <p class="hero-sub">PRIVÉ</p>
+  <p class="hero-desc">La maestría de la hospitalidad,<br>en la intimidad de su residencia.</p>
+  <div class="hero-divider"><span></span><em>SOLO ACCESIBLE POR REFERIDO PERSONAL</em><span></span></div>
+  <a href="#servicios" class="cta-btn">DESCUBRIR LA EXPERIENCIA</a>
+  <div class="scroll-hint"><span>CONTINUAR</span><div class="scroll-line"></div></div>
+</section>
+<section class="problema">
+  <div class="problema-inner">
+    <div class="reveal">
+      <p class="problema-quote">"Organizó todo con semanas de anticipación.<br>Al final de la noche,<br><em>faltó el 30% del licor</em><br>y nadie supo explicar cómo."</p>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <span class="section-label">EL PROBLEMA QUE TODOS CONOCEN</span>
+      <div class="gold-line"></div>
+      <div class="problema-text">
+        <p>Organizar una reunión privada en Caracas implica un riesgo que nadie nombra abiertamente: <strong>el desvío sistemático de insumos</strong>. Licores que desaparecen. Alimentos que nunca llegaron completos. Proveedores que inflan presupuestos.</p>
+        <p>El resultado es siempre el mismo: <strong>usted termina pagando más, recibiendo menos</strong>, sin poder señalar exactamente dónde ocurrió.</p>
+        <p>VANTARD existe para cerrar esa brecha. Nuestro modelo de <strong>gestión integral de suministros</strong> convierte cada reunión en un proceso auditado, transparente y blindado de principio a fin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="servicios" id="servicios">
+  <div style="max-width:1100px;margin:0 auto;text-align:center">
+    <span class="section-label reveal">NUESTROS SERVICIOS</span>
+    <h2 class="section-title reveal reveal-delay-1" style="max-width:580px;margin:0 auto 16px">Tres disciplinas.<br>Una sola exigencia.</h2>
+    <p class="section-body reveal reveal-delay-2" style="max-width:520px;margin:0 auto">Cada profesional es seleccionado bajo un protocolo estricto de discreción, técnica y presentación.</p>
+  </div>
+  <div class="servicios-grid">
+    <div class="servicio-card reveal">
+      <span class="servicio-num">01</span>
+      <svg class="servicio-icon" viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="20" stroke="#C4A35A" stroke-width="0.7" opacity="0.3"/><path d="M14 28 Q22 12 30 28" stroke="#C4A35A" stroke-width="1.2" fill="none" stroke-linecap="round"/><line x1="22" y1="28" x2="22" y2="34" stroke="#C4A35A" stroke-width="1.2" stroke-linecap="round"/><line x1="17" y1="34" x2="27" y2="34" stroke="#C4A35A" stroke-width="1" stroke-linecap="round"/><path d="M10 18 Q22 9 34 18" stroke="#C4A35A" stroke-width="0.6" fill="none" opacity="0.4"/></svg>
+      <p class="servicio-name">CHEF PRIVADO</p>
+      <p class="servicio-desc">Diseño y ejecución de menús de autor adaptados al paladar y la ocasión. Tres colecciones: gastronomía local de vanguardia, clásicos europeos o finger food de alta gama para cócteles.</p>
+      <div class="servicio-detail">MENÚ DE AUTOR · INSUMOS AUDITADOS · HASTA 20 PAX</div>
+    </div>
+    <div class="servicio-card reveal reveal-delay-1">
+      <span class="servicio-num">02</span>
+      <svg class="servicio-icon" viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="20" stroke="#C4A35A" stroke-width="0.7" opacity="0.3"/><rect x="16" y="12" width="12" height="16" rx="6" stroke="#C4A35A" stroke-width="1.2" fill="none"/><line x1="22" y1="28" x2="22" y2="34" stroke="#C4A35A" stroke-width="1.2" stroke-linecap="round"/><line x1="12" y1="22" x2="16" y2="22" stroke="#C4A35A" stroke-width="1" stroke-linecap="round"/><line x1="28" y1="22" x2="32" y2="22" stroke="#C4A35A" stroke-width="1" stroke-linecap="round"/></svg>
+      <p class="servicio-name">MIXOLOGÍA DE AUTOR</p>
+      <p class="servicio-desc">Barras conceptuales con destilería de alta gama. Cuatro Signature Cocktails diseñados en armonía con el menú. Auditoría previa de la cava del anfitrión para maximizar cada botella.</p>
+      <div class="servicio-detail">4 SIGNATURE COCKTAILS · AUDITORÍA DE CAVA · CRISTALERÍA FINA</div>
+    </div>
+    <div class="servicio-card reveal reveal-delay-2">
+      <span class="servicio-num">03</span>
+      <svg class="servicio-icon" viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="20" stroke="#C4A35A" stroke-width="0.7" opacity="0.3"/><rect x="12" y="20" width="20" height="12" rx="1" stroke="#C4A35A" stroke-width="1.2" fill="none"/><line x1="12" y1="16" x2="32" y2="16" stroke="#C4A35A" stroke-width="1" stroke-linecap="round"/><line x1="16" y1="16" x2="16" y2="20" stroke="#C4A35A" stroke-width="0.8"/><line x1="22" y1="16" x2="22" y2="20" stroke="#C4A35A" stroke-width="0.8"/><line x1="28" y1="16" x2="28" y2="20" stroke="#C4A35A" stroke-width="0.8"/></svg>
+      <p class="servicio-name">PROTOCOLO DE SALÓN</p>
+      <p class="servicio-desc">Servicio de mesa de nivel hotelero en la intimidad de su hogar. Montaje de protocolo impecable, atención discreta durante el evento y retiro silencioso al finalizar.</p>
+      <div class="servicio-detail">PROTOCOLO 5 ESTRELLAS · MONTAJE · ATENCIÓN INVISIBLE</div>
+    </div>
+  </div>
+</section>
+<section class="costos" id="costos">
+  <div class="costos-inner">
+    <div class="costos-intro">
+      <span class="section-label reveal">TRANSPARENCIA TOTAL</span>
+      <h2 class="section-title reveal reveal-delay-1" style="text-align:center">Inversión por experiencia.</h2>
+      <div class="gold-line reveal reveal-delay-2" style="margin:0 auto 24px"></div>
+      <p class="section-body reveal reveal-delay-2" style="text-align:center">Sin sorpresas. Sin desvíos. Cada centavo acordado antes del primer cuchillo en la cocina.</p>
+    </div>
+    <div class="reveal">
+      <table class="costos-table">
+        <thead><tr><th>SERVICIO</th><th>DESCRIPCIÓN</th><th>INVERSIÓN</th></tr></thead>
+        <tbody>
+          <tr><td>Consultoría de Evento</td><td>Planificación integral, costeo de insumos y logística auditada</td><td class="precio">$250 — $400</td></tr>
+          <tr><td>Chef de Cuisine</td><td>Diseño de menú, adquisición verificada de insumos y ejecución hasta 12 pax</td><td class="precio">$350 — $600</td></tr>
+          <tr><td>Mixología de Autor</td><td>Barra completa, Signature Cocktails y auditoría de cava</td><td class="precio">$150 — $250</td></tr>
+          <tr><td>Protocolo de Salón</td><td>Mesonero o bartender adicional por profesional, montaje y servicio</td><td class="precio">$150 — $250</td></tr>
+          <tr class="fee-row"><td>Fee de Exclusividad</td><td>Reserva de fecha, gestión de proveedores VIP y garantía de insumos</td><td class="precio">15% del total</td></tr>
+        </tbody>
+      </table>
+      <p class="costos-note">Cada presupuesto es una propuesta personal, elaborada para su reunión específica.<br>No existe un paquete estándar porque no existe una reunión estándar.</p>
+    </div>
+  </div>
+</section>
+<section class="referidos">
+  <div class="referidos-inner">
+    <div class="reveal">
+      <p class="referidos-mark">"VANTARD no tiene publicidad,<br>ni vitrina, ni redes sociales.<br><br><em>Solo existe para quienes<br>ya saben que existe.</em>"</p>
+    </div>
+    <div class="ref-divider reveal reveal-delay-1"><span></span><em>ACCESO EXCLUSIVO</em><span></span></div>
+    <p class="referidos-sub reveal reveal-delay-2">Si usted recibió esta dirección, alguien en su círculo<br>consideró que pertenece aquí.</p>
+    <a href="#contacto" class="cta-btn reveal reveal-delay-3">INICIAR CONTACTO</a>
+  </div>
+</section>
+<section class="contacto" id="contacto">
+  <div class="contacto-inner">
+    <div class="reveal">
+      <svg width="56" height="66" viewBox="0 0 120 140" fill="none">
+        <path d="M60 4 L108 28 L108 72 C108 104 84 122 60 132 C36 122 12 104 12 72 L12 28 Z" stroke="#C4A35A" stroke-width="1.2" fill="none"/>
+        <path d="M22 22 Q60 6 98 22" stroke="#C4A35A" stroke-width="1.2" fill="none"/>
+        <line x1="34" y1="38" x2="57" y2="98" stroke="#C4A35A" stroke-width="2" stroke-linecap="round"/>
+        <line x1="86" y1="38" x2="63" y2="98" stroke="#C4A35A" stroke-width="2" stroke-linecap="round"/>
+        <line x1="44" y1="38" x2="63" y2="82" stroke="#C4A35A" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+        <line x1="76" y1="38" x2="57" y2="82" stroke="#C4A35A" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+        <circle cx="60" cy="98" r="2.5" fill="#C4A35A"/>
+      </svg>
+    </div>
+    <span class="section-label reveal" style="margin-top:28px">CONTACTO DIRECTO</span>
+    <span class="contacto-number reveal reveal-delay-1">+58 424 235 3788</span>
+    <span class="contacto-label reveal reveal-delay-1">WHATSAPP · SOLO PARA REFERIDOS</span>
+    <a href="https://wa.me/584242353788?text=Buenas%2C%20me%20fue%20compartido%20el%20contacto%20de%20VANTARD%20Priv%C3%A9.%20Me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios." class="wa-btn reveal reveal-delay-2" target="_blank">ESCRIBIR POR WHATSAPP</a>
+    <p class="contacto-cierre reveal reveal-delay-3">Comparta su nombre, la fecha del evento<br>y quién le compartió este contacto.<br><br>Nos pondremos en comunicación en las siguientes 24 horas.</p>
+  </div>
+</section>
+<footer>
+  <span class="footer-name">VANTARD PRIVÉ</span>
+  <span class="footer-tag">CARACAS · SOLO POR REFERIDO PERSONAL</span>
+</footer>
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
